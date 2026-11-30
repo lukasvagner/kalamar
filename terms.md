@@ -1,6 +1,6 @@
 # Kalamar terms of use
 
-*Last updated: 10 November 2026* · [Česky](terms.cs.md)
+*Last updated: 30 November 2026* · [Česky](terms.cs.md)
 
 Kalamar is made by Lukas Vagner ("we" below). You get Kalamar from Apple's App Store, so your
 licence to use it is **Apple's Licensed Application End User License Agreement** (the "Standard
@@ -16,6 +16,12 @@ import (PDFs, pictures, other apps' notebooks).
 Your notes are stored on your iPad. Deleting the app, losing or resetting the iPad deletes them.
 Turn on automatic backup (Settings → Backup) to keep copies in a folder you choose. We can't
 recover notes for you.
+
+## Kalamar for PC
+Kalamar for PC is an optional companion for your computer: it shows your notes there and lets you
+edit them, over your local Wi-Fi only. You don't need it to use Kalamar. It doesn't come from the
+App Store, so the Standard EULA doesn't cover it; these terms do, including "The app as it is"
+below. Edits made on the PC change the notes on your iPad, so keep backups on.
 
 ## Check the results
 Kalamar reads handwriting and works things out: calculations, units, graphs, key points, circuit

@@ -14,8 +14,8 @@ On My iPad › Kalamar.
 Google Drive, OneDrive…). Kalamar then copies what changed there, with older versions. Restore
 brings notebooks back from that folder, for example on a new iPad.
 
-**How do I move my notes from another app?** New → Import from Noteful brings Noteful notebooks in
-with the ink still editable. From any other app, export a PDF and open it in Kalamar (or share it to
+**How do I move my notes from another app?** New → Import from Noteful or GoodNotes brings their
+notebooks in with the ink still editable. From any other app, export a PDF and open it in Kalamar (or share it to
 Kalamar): you can write on it.
 
 **Which gestures are there?** Settings → Help shows them with small animations, and
@@ -26,7 +26,13 @@ digits and letters once the way you write them. When a reading is wrong, correct
 from corrections.
 
 **Does Kalamar need the internet?** No. It works fully offline. Only things you choose (Ask AI,
-links, a cloud backup folder) use the internet, through other apps.
+links, a cloud backup folder) use the internet, through other apps. Kalamar for PC uses only your
+local Wi-Fi.
+
+**What is Kalamar for PC?** An optional companion that shows your notes on your computer and lets you
+edit them there. The iPad and the PC talk directly over your local Wi-Fi, encrypted, after you pair
+them in Settings → PC viewer (scan the QR code the PC shows). Nothing goes through the internet or
+through us. You don't need it: everything else in Kalamar works without it.
 
 **Which iPads?** iPads with iPadOS 17 or later. The Apple Pencil is recommended; finger drawing can
 be turned on.

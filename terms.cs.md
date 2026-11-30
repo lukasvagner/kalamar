@@ -1,6 +1,6 @@
 # Podmínky použití aplikace Kalamar
 
-*Poslední změna: 10. listopadu 2026* · [English](terms.md)
+*Poslední změna: 30. listopadu 2026* · [English](terms.md)
 
 Kalamar vytvořil Lukas Vagner (dále „my“). Kalamar získáváte z App Storu společnosti Apple, takže
 vaše licence k jeho používání je **Licenční smlouva s koncovým uživatelem licencované aplikace
@@ -17,6 +17,13 @@ používat, co importujete (PDF, obrázky, sešity z jiných aplikací), odpoví
 Vaše poznámky jsou uložené ve vašem iPadu. Smazáním aplikace, ztrátou nebo resetem iPadu se smažou.
 Zapněte automatické zálohování (Nastavení → Záloha), aby se kopie ukládaly do složky, kterou si
 vyberete. Poznámky za vás obnovit neumíme.
+
+## Kalamar for PC
+Kalamar for PC je volitelný doplněk pro váš počítač: ukazuje v něm vaše poznámky a dají se v něm
+upravovat, a to jen přes vaši místní síť Wi-Fi. K používání Kalamaru ho nepotřebujete. Nepochází
+z App Storu, takže se na něj standardní EULA nevztahuje; vztahují se na něj tyto podmínky, včetně
+části „Aplikace tak, jak je“ níže. Úpravy v počítači mění poznámky ve vašem iPadu, proto mějte
+zapnuté zálohování.
 
 ## Kontrolujte výsledky
 Kalamar čte rukopis a počítá: výpočty, jednotky, grafy, význačné body, hodnoty v obvodech, míry,

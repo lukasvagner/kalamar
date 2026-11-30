@@ -1,22 +1,27 @@
 # Kalamar privacy policy
 
-*Last updated: 10 November 2026* · [Česky](privacy.cs.md)
+*Last updated: 30 November 2026* · [Česky](privacy.cs.md)
 
 Kalamar is a note-taking app for the iPad, made by Lukas Vagner ("we" below). **It collects nothing
 about you.** There are no accounts, no analytics, no advertising, no tracking and no servers of ours:
 the app sends nothing to us or to anyone else.
 
 ## Where your notes are
-- **On your iPad.** Notebooks, recordings, stickers, flash card decks, your handwriting samples and
-  settings are kept in the app's storage on the iPad (the notebooks are visible in the Files app,
+- **On your iPad.** Notebooks, recordings, stickers, flash card decks, your handwriting samples,
+  the Pomodoro timer's count of focuses (the tomatoes) and its last focus summary, and settings are kept in the app's storage on the iPad (the notebooks are visible in the Files app,
   On My iPad › Kalamar). Deleting the app deletes them, but not your backups.
 - **In the backup folder you choose.** If you turn on automatic backup (Settings → Backup), Kalamar
   copies your notebooks into the folder you picked in the Files app. If that folder is in a cloud
   drive (iCloud Drive, Google Drive, OneDrive…), that service stores the copies under its own
   privacy policy. Kalamar never picks a folder by itself.
-- **On your own PC, if you use the viewer.** The Kalamar viewer on your PC receives your notes
-  directly over your local network, after you enter its address and pairing code. Nothing goes
-  through the internet or through us.
+- **On your own PC, if you use Kalamar for PC.** Kalamar for PC is optional. It shows your notes
+  on your own computer and lets you edit them there. The iPad and the PC talk directly over your
+  local Wi-Fi network, only after you pair them (by scanning the QR code the PC shows, or by
+  typing its address and pairing code). The connection is encrypted (HTTPS), and the iPad accepts
+  only the certificate of the PC it was paired with. Changes you make on the PC are sent back to
+  the iPad the same way. Nothing goes through the internet or through us. The PC announces
+  itself on your local network (Bonjour) so the iPad can find it again when its address changes.
+  The copies on the PC stay there until you delete them.
 
 ## What the app uses, and when
 - **Handwriting reading** (search, To text, Calculate, Graph, circuits) runs on the iPad with
@@ -24,17 +29,23 @@ the app sends nothing to us or to anyone else.
   Settings → Handwriting stay on the iPad.
 - **The microphone** is used only while you record (the microphone button). Recordings stay in the
   notebook.
-- **The camera** is used only when you take a photo or scan a document into a notebook.
-- **Photos:** you pick pictures to insert with the system picker, which gives the app only the
-  pictures you choose. Kalamar saves to your photo library only when you choose Save Image.
-- **The local network** is used only for the PC viewer, when you turn on Live view on PC.
-- **Ask AI and Export for AI** copy a picture of the screen or the notes you choose, and open the
-  AI app or website you picked (for example Claude, ChatGPT or Gemini), or the share sheet. What you
-  then paste or send there is between you and that service, under its own terms and privacy
-  policy. Kalamar itself sends nothing.
+- **The camera** is used only when you take a photo or scan a document into a notebook, or scan
+  the QR code to pair Kalamar for PC. The QR scanner looks only for Kalamar's own pairing code;
+  nothing it sees is kept.
+- **Photos:** you add pictures and animated GIFs with the system picker (which gives the app only
+  the pictures you choose), by dragging them in or by pasting them. Kalamar adds to your photo library only when you choose Save
+  Image.
+- **The local network** is used only for Kalamar for PC, when you turn on Live view on PC.
+- **Notifications** are used only by the Pomodoro timer, to tell you when a focus or a break ends,
+  and its time left can show on the Lock Screen. They are scheduled on the iPad itself; nothing is
+  sent to us or through a server. You can turn them off in the iPad's Settings.
+- **Ask AI and Export for AI** copy a picture of the screen or the notes you choose to the
+  clipboard, and open the AI app or website you picked (Claude, ChatGPT, Gemini, or your own app or
+  link), or the share sheet. What you then paste or send there is between you and that service,
+  under its own terms and privacy policy. Kalamar itself sends nothing, and nothing goes to us.
 - **Links** in your notes open in Safari or another app only when you choose to open them.
-- **Imports** (PDFs, Noteful and GoodNotes notebooks, pictures) are read from the files you pick and kept on the
-  iPad.
+- **Imports** (PDFs, Noteful and GoodNotes notebooks, pictures, GIFs) are read from the files you
+  pick and kept on the iPad.
 
 ## Your rights
 We hold no personal data about you, so there is nothing we can show, correct, hand over or delete.
