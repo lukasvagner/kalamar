@@ -1,8 +1,8 @@
 # Zásady ochrany soukromí aplikace Kalamar
 
-*Poslední změna: 30. listopadu 2026* · [English](privacy.md)
+*Poslední změna: 5. prosince 2026* · [English](privacy.md)
 
-Kalamar je aplikace na poznámky pro iPad, kterou vytvořil Lukas Vagner (dále „my“). **Nesbírá o vás
+Kalamar je aplikace na poznámky pro iPad a iPhone, kterou vytvořil Lukas Vagner (dále „my“). **Nesbírá o vás
 nic.** Nejsou v ní účty, analytika, reklamy, sledování ani žádné naše servery: aplikace neposílá nic
 nám ani nikomu jinému.
 
@@ -23,6 +23,10 @@ nám ani nikomu jinému.
   v počítači, se stejnou cestou posílají zpět do iPadu. Nic nejde přes internet ani přes nás.
   Počítač se ve vaší místní síti ohlašuje (Bonjour), aby ho iPad našel, i když se změní jeho
   adresa. Kopie v počítači v něm zůstávají, dokud je nesmažete.
+- **Ve vašem vlastním iPhonu, pokud ho propojíte.** Kalamar v iPhonu má kopii sešitů z iPadu ke čtení
+  i psaní, umí posílat do iPadu fotky a sdílet s ním časovač Pomodoro. Oba spolu mluví přímo na blízko (spojení
+  mezi zařízeními od Applu přes Wi-Fi a Bluetooth), a to až poté, co je propojíte kódem, a každá
+  zpráva se ověřuje klíčem z tohoto propojení. Nic nejde přes internet ani přes nás.
 
 ## Co aplikace používá a kdy
 - **Čtení rukopisu** (hledání, Na text, Spočítat, Graf, obvody) běží v iPadu pomocí frameworků
@@ -35,7 +39,8 @@ nám ani nikomu jinému.
 - **Fotky:** obrázky a animované GIFy přidáváte systémovým výběrem (který aplikaci dá jen ty
   obrázky, které vyberete), přetažením nebo vložením. Do vaší knihovny fotek Kalamar přidává jen
   když zvolíte Uložit obrázek.
-- **Místní síť** se používá jen pro Kalamar for PC, když zapnete Živé zobrazení na PC.
+- **Místní síť** se používá jen pro Kalamar for PC (když zapnete Živé zobrazení na PC) a k
+  propojení vašeho iPhonu s iPadem.
 - **Oznámení** používá jen časovač Pomodoro, aby vám řekl, kdy končí soustředění nebo přestávka,
   a zbývající čas se může ukazovat na zamčené obrazovce. Naplánují se přímo v iPadu; nic se
   neposílá nám ani přes žádný server. Vypnout je můžete v Nastavení iPadu.

@@ -1,8 +1,8 @@
 # Kalamar privacy policy
 
-*Last updated: 30 November 2026* · [Česky](privacy.cs.md)
+*Last updated: 5 December 2026* · [Česky](privacy.cs.md)
 
-Kalamar is a note-taking app for the iPad, made by Lukas Vagner ("we" below). **It collects nothing
+Kalamar is a note-taking app for the iPad and the iPhone, made by Lukas Vagner ("we" below). **It collects nothing
 about you.** There are no accounts, no analytics, no advertising, no tracking and no servers of ours:
 the app sends nothing to us or to anyone else.
 
@@ -22,6 +22,11 @@ the app sends nothing to us or to anyone else.
   the iPad the same way. Nothing goes through the internet or through us. The PC announces
   itself on your local network (Bonjour) so the iPad can find it again when its address changes.
   The copies on the PC stay there until you delete them.
+- **On your own iPhone, if you link it.** Kalamar on the iPhone keeps a copy of your iPad's
+  notebooks to read and write in, sends photos to the iPad and share the Pomodoro timer with it. The two talk directly to each other
+  nearby (Apple's peer-to-peer connection over Wi-Fi and Bluetooth), only after you link them with
+  a code, and every message is checked with the key from that linking. Nothing goes through the
+  internet or through us.
 
 ## What the app uses, and when
 - **Handwriting reading** (search, To text, Calculate, Graph, circuits) runs on the iPad with
@@ -35,7 +40,8 @@ the app sends nothing to us or to anyone else.
 - **Photos:** you add pictures and animated GIFs with the system picker (which gives the app only
   the pictures you choose), by dragging them in or by pasting them. Kalamar adds to your photo library only when you choose Save
   Image.
-- **The local network** is used only for Kalamar for PC, when you turn on Live view on PC.
+- **The local network** is used only for Kalamar for PC (when you turn on Live view on PC) and to
+  link your own iPhone and iPad.
 - **Notifications** are used only by the Pomodoro timer, to tell you when a focus or a break ends,
   and its time left can show on the Lock Screen. They are scheduled on the iPad itself; nothing is
   sent to us or through a server. You can turn them off in the iPad's Settings.
