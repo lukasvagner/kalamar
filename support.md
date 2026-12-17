@@ -14,8 +14,8 @@ On My iPad › Kalamar.
 Google Drive, OneDrive…). Kalamar then copies what changed there, with older versions. Restore
 brings notebooks back from that folder, for example on a new iPad.
 
-**How do I move my notes from another app?** New → Import from Noteful or GoodNotes brings their
-notebooks in with the ink still editable. From any other app, export a PDF and open it in Kalamar (or share it to
+**How do I move my notes from another app?** New → Import → Notebook files brings in notebooks
+exported from some other note apps, with the ink still editable. From any other app, export a PDF and open it in Kalamar (or share it to
 Kalamar): you can write on it.
 
 **Which gestures are there?** Settings → Help shows them with small animations, and

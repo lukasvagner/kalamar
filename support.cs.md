@@ -14,8 +14,8 @@ Na mém iPadu › Kalamar.
 Disku, OneDrive…). Kalamar tam pak kopíruje, co se změnilo, i se staršími verzemi. Obnovit vrátí
 sešity z této složky, například na novém iPadu.
 
-**Jak přenést poznámky z jiné aplikace?** Nový → Import z Noteful nebo GoodNotes přenese jejich
-sešity s rukopisem, který jde dál upravovat. Z jakékoli jiné aplikace exportujte PDF a otevřete ho
+**Jak přenést poznámky z jiné aplikace?** Nové → Import → Soubory sešitů přenese sešity exportované
+z některých jiných aplikací na poznámky i s rukopisem, který jde dál upravovat. Z jakékoli jiné aplikace exportujte PDF a otevřete ho
 v Kalamaru (nebo ho do Kalamaru nasdílejte): můžete do něj psát.
 
 **Jaká gesta tu jsou?** Nastavení → Nápověda je ukáže s krátkými animacemi a Kalamar sám
