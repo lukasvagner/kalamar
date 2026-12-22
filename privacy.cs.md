@@ -1,15 +1,15 @@
 # Zásady ochrany soukromí aplikace Kalamar
 
-*Poslední změna: 5. prosince 2026* · [English](privacy.md)
+*Poslední změna: 22. prosince 2026* · [English](privacy.md)
 
 Kalamar je aplikace na poznámky pro iPad a iPhone, kterou vytvořil Lukas Vagner (dále „my“). **Nesbírá o vás
 nic.** Nejsou v ní účty, analytika, reklamy, sledování ani žádné naše servery: aplikace neposílá nic
 nám ani nikomu jinému.
 
 ## Kde jsou vaše poznámky
-- **Ve vašem iPadu.** Sešity, nahrávky, nálepky, balíčky kartiček, vzorky vašeho písma, počet
-  soustředění v časovači Pomodoro (rajčata) a jeho shrnutí posledního soustředění a nastavení
-  jsou uložené v úložišti aplikace v iPadu (sešity uvidíte v aplikaci Soubory, Na mém iPadu ›
+- **Ve vašem iPadu.** Sešity, nahrávky a jejich přepisy, nálepky, balíčky kartiček, vzorky vašeho
+  písma, počet soustředění v časovači Pomodoro (rajčata) a jeho shrnutí posledního soustředění, co
+  jste vybrali pro přísný režim, a nastavení jsou uložené v úložišti aplikace v iPadu (sešity uvidíte v aplikaci Soubory, Na mém iPadu ›
   Kalamar). Smazáním aplikace se smažou, ale vaše zálohy ne.
 - **Ve složce pro zálohy, kterou si vyberete.** Když zapnete automatické zálohování (Nastavení →
   Záloha), Kalamar kopíruje vaše sešity do složky, kterou jste vybrali v aplikaci Soubory. Pokud je
@@ -33,6 +33,24 @@ nám ani nikomu jinému.
   Applu přímo v zařízení. Vaše písmo se nikam neposílá. Vzorky, které napíšete v Nastavení →
   Rukopis, zůstávají v iPadu.
 - **Mikrofon** se používá jen během nahrávání (tlačítko mikrofonu). Nahrávky zůstávají v sešitu.
+- **Rozpoznávání řeči** se používá jen když necháte nahrávku přepsat na text (Přepsat). Běží přímo
+  v zařízení pomocí frameworků Applu; iOS si předtím může od Applu jednou stáhnout jazykový model,
+  stejně jako pro své vlastní funkce. Nahrávka se nikam neposílá: když zařízení neumí jazyk přepsat
+  bez internetu, Kalamar to řekne a nic dalšího neudělá. Nahrávka i její text zůstávají v sešitu.
+- **Face ID, Touch ID nebo kód zařízení** se používá jen k otevření sešitů, které jste zamkli.
+  Ověření dělá iOS a Kalamaru řekne jen to, jestli se povedlo; Kalamar váš obličej, otisk prstu ani
+  kód nikdy nevidí. Zámek brání ostatním otevřít sešit v Kalamaru a v zamčeném sešitu se nehledá ani
+  se neposílá do Kalamar for PC. Soubory sešitu nešifruje: v aplikaci Soubory a ve vašich zálohách
+  jsou tak, jak jsou.
+- **Čas u obrazovky** používá jen přísný režim časovače Pomodoro, který je vypnutý, dokud ho
+  nezapnete a nepovolíte. Aplikace, kategorie a weby, které se mají při soustředění blokovat,
+  vyberete ve výběru od Applu; Kalamar z něj dostane jen anonymní značky, ne názvy, a ty zůstávají
+  v zařízení (sdílí je jen s vlastními rozšířeními Kalamaru pro Čas u obrazovky, která je na začátku
+  a na konci soustředění zablokují a odblokují, i když je Kalamar zavřený, a ukazují blokovací
+  obrazovku Kalamaru). Kalamar nevidí, které aplikace používáte ani jak dlouho, a nic o nich nikam
+  neposílá. Když máte propojený iPhone a zapnuté Blokovat i na iPhonu, iPad mu řekne jen to, do kdy
+  jeho soustředění trvá; iPhone pak zablokuje to, co jste vybrali v iPhonu. Přísný režim můžete
+  kdykoli vypnout a přístup Kalamaru k Času u obrazovky odebrat v Nastavení zařízení.
 - **Fotoaparát** se používá jen když fotíte nebo skenujete dokument do sešitu, nebo když skenujete
   QR kód pro spárování s Kalamar for PC. Čtečka QR kódů hledá jen párovací kód Kalamaru; nic z toho,
   co vidí, se neukládá.
